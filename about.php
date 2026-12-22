@@ -1,0 +1,2 @@
+<?php require 'includes/init.php'; top('About'); ?><h1>About PixelDesk</h1><p>We are a small web studio. Every client can see where their project stands without having to call us.</p>
+<img class="shot big" src="<?=photo('office')?>" alt="Illustration of our team"><h2>How we work</h2><ol class="steps"><li class="done">You send a request</li><li class="done">We build it</li><li class="done">You review it</li><li class="done">We launch</li></ol><?php bottom();
