@@ -9,7 +9,7 @@ mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 $db = new mysqli(
     'sql111.infinityfree.com',
     'if0_43759023',
-    'YOUR_NEW_MYSQL_PASSWORD',
+    'zdcs1I0u6T',
     'if0_43759023_pixeldesk',
     3306
 );
